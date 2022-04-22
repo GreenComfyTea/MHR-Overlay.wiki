@@ -1,12 +1,29 @@
 Welcome to MHR-Overlay wiki. Here you will find FAQ that can be used as a ground to troubleshooting, and some explanation of customization parameters.
 
-**This mod is solely intended to empower players with means of self-improvement. Please don't use the information provided by this tool**
-**to make hurtful comments and actions toward other players.**<span style="color:blue">some *blue* text</span>
+**This mod is solely intended to empower players with means of self-improvement. Please don't use the information provided by this tool to make hurtful comments and actions toward other players.**
 ***
-### Links:
+### Links
 **[FAQ](https://github.com/GreenComfyTea/MHR-Overlay/wiki/FAQ)**  
 **[Requirements-and-Installation](https://github.com/GreenComfyTea/MHR-Overlay/wiki/Requirements-and-Installation)**  
 ***
+### Credits
+**GreenComfyTea** - creator of the mod and it's main contributor, Russian translation.
+**cursecat** - creator of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26), [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134) plugin and [Monster Has HP Bar](https://www.nexusmods.com/monsterhunterrise/mods/43) mod, which provided an example on how to retrieve monster HP data.  
+**praydog2** - creator of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26). Contributed huge improvements to the performance of the mod.  
+**coavins** - creator of [coavins damage meter](https://www.nexusmods.com/monsterhunterrise/mods/68) mod.  
+  
+**neatnet** - Korean translation.
+**s9000008** - Chinese translation.
+***
+### Support
 
-### Credits: 
-**GreenComfyTea** - creator of the mod and it's main contributor.
+You can support me by donating! I would appreciate it! But anyway, thank you for using this mod!
+
+ <a href="https://streamelements.com/greencomfytea/tip">
+  <img alt="Qries" src="https://panels-images.twitch.tv/panel-48897356-image-c6155d48-b689-4240-875c-f3141355cb56">
+</a>
+<a href="https://ko-fi.com/greencomfytea">
+  <img alt="Qries" src="https://panels-images.twitch.tv/panel-48897356-image-c2fcf835-87e4-408e-81e8-790789c7acbc">
+</a>
+
+
