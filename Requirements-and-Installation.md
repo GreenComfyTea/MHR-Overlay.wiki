@@ -18,5 +18,5 @@ REFramework Direct2D is a REFramework plugin for drawing on-screen graphics. Whi
 
 Final paths should be like this:
 
-    MonsterHunterRise/reframework/autorun/MHR_Overlay.lua
+    MonsterHunterRise/reframework/autorun/MHR_Overlay.lua file
     MonsterHunterRise/reframework/autorun/MHR_Overlay folder
