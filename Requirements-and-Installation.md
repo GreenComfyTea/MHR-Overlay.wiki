@@ -5,6 +5,7 @@
 Both requirements are mandatory. Without them the mod won't work. Install them accordingly to their installation guides.
 
 REFramework is a modding tool/framework that exposed in-game values and functions. It also runs the Lua scripting system, for which this mod was written for.
+
 REFramework Direct2D is a REFramework plugin for drawing on-screen graphics. While the framework already has such functionality built-in, this plugin looks better imo and has unicode font support necessary for korean/japanese/chinese/etc.
 
 ### Installation:
