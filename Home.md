@@ -4,7 +4,9 @@ Welcome to MHR-Overlay wiki. Here you will find FAQ that can be used as a ground
 ***
 ### Links
 **[FAQ](https://github.com/GreenComfyTea/MHR-Overlay/wiki/FAQ)**  
-**[Requirements-and-Installation](https://github.com/GreenComfyTea/MHR-Overlay/wiki/Requirements-and-Installation)**  
+**[Requirements and Installation](https://github.com/GreenComfyTea/MHR-Overlay/wiki/Requirements-and-Installation)**  
+**[Troubleshooting](https://github.com/GreenComfyTea/MHR-Overlay/wiki/Troubleshooting)**  
+
 ***
 ### Credits
 **GreenComfyTea** - creator of the mod and it's main contributor, Russian translation.  
