@@ -23,7 +23,7 @@
 * Poison;
 * Blast;
 * Exhaust;
-* Ride;
+* Wyvern Riding;
 * Waterblight;
 * Fireblight;
 * Iceblight;
