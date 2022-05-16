@@ -3,6 +3,8 @@
 The overlay has 2 dependencies: [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26) and [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134). Install the latest versions of those first. After it is done, download the overlay and simply unzip the downloaded archive into the game's root folder.
 
 Refer to [Requirements and Installation](https://github.com/GreenComfyTea/MHR-Overlay/wiki/Requirements-and-Installation) page for more detailed guide.
+
+**Vortex is not supported! Vortex is known for causing problems and should be avoided at all cost! I am responsible for any problems you encounter if you are using it!**
 ***
 ### 2. What is the correct location of the mod?
 
