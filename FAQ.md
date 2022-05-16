@@ -4,7 +4,7 @@ The overlay has 2 dependencies: [REFramework](https://www.nexusmods.com/monsterh
 
 Refer to [Requirements and Installation](https://github.com/GreenComfyTea/MHR-Overlay/wiki/Requirements-and-Installation) page for more detailed guide.
 
-**Vortex is not supported! Vortex is known for causing problems and should be avoided at all cost! I am not responsible for any problems you encounter if you are using it!**
+**Vortex is not supported! Vortex is known for causing problems and should be avoided at all cost! I am not responsible for any problems you encounter if you use it!**
 ***
 ### 2. What is the correct location of the mod?
 
