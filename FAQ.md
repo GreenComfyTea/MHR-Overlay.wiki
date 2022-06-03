@@ -51,7 +51,7 @@ This mod retrieves a lot of data and draws a lot of graphics on the screen. Perf
 
   * Lower "Customization Menu -> Global Settings -> Performance -> Max Monster Updates per Tick". This will make retrieving data from the game slower. Default is 2. Which is already pretty low.
 ***
-### 11. I encountered an issue but deleting the config didn't work. I want to report about the issue.
+### 11. I encountered an issue but deleting the config didn't work. I want to report about the issue or ask for help.
 
 Before reporting any issue - make sure it hasn't been reported already. The more info you provide the higher are the chances that I will be able to reproduce and fix it.
 
