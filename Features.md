@@ -44,6 +44,7 @@ Static or Dynamic.
 * Health;
 * Stamina (not actually used, but the game still assigns the values properly);
 * Ailments.
+* Ailment Buildups (only stun, poison, stun).
 
 ***
 ### Large Monster UI
@@ -62,6 +63,7 @@ Static and/or Dynamic.
 * Rage;
 * Parts Flinch Health;
 * Ailments.
+* Ailment Buildups (only stun, poison, stun).
 
 ***
 ### Damage Meter UI
