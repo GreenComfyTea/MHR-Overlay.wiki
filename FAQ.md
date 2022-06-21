@@ -25,7 +25,9 @@ No. The minimal version of [REFramework](https://www.nexusmods.com/monsterhunter
 ***
 ### 5. Can I use an older version of [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134)?
 
-The minimal version of [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134) required for this mod to work is v0.4.0.
+The minimal version of [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134) required for this mod to work is v0.4.0 on Windows.  
+  
+On Steam Deck/Linux/Proton/Wine it **must not** be installed at all for mod to work.
 ***
 ### 6. If I update the mod do I have to remake my config from zero?
 
