@@ -1,6 +1,9 @@
 ### 1. How do I install the mod?
 
-The overlay has 2 dependencies: [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26) and [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134). Install the latest versions of those first. After it is done, download the overlay and simply unzip the downloaded archive into the game's root folder.
+The overlay has 2 dependencies: [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26) and (optional) [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134).  
+On windows install the latest versions of both first.  
+On Steam Deck/Linux/Proton/Wine only install [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26). REFramework Direct2D **must not** be installed for the mod to work.  
+After it is done, download the overlay and simply unzip the downloaded archive into the game's root folder.
 
 Refer to [Requirements and Installation](https://github.com/GreenComfyTea/MHR-Overlay/wiki/Requirements-and-Installation) page for more detailed guide.
 
