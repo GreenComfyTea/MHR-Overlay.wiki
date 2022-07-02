@@ -50,7 +50,7 @@ No, unfortunately displaying the overlay on other monitors is impossible. The ov
 ***
 ### 10. My FPS is low when I use this mod.
 
-This mod retrieves a lot of data and draws a lot of graphics on the screen. Performance impact is inevitable. You can sorta control it:
+This mod retrieves a lot of data and draws a lot of graphics on the screen. Performance impact is inevitable. I do everything within my capabilities to optimize the mod and improve performance. You can sorta control it:
 
   * Lower "Max Update Rate" in [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134) menu. This will make it so graphics are being drawn at lower frame rate. Note that this will lead to severe jitter of dynamically drawn elements (dynamically positioned large monster UI, small monster UI and endemic life UI) if the value is lower than your monitor frequency;
 
