@@ -61,7 +61,7 @@ Static and/or Dynamic.
 * Capture Health Threshold;
 * Stamina;
 * Rage;
-* Parts Flinch Health;
+* Parts HP, Break and Sever values;
 * Ailments.
 * Ailment Buildups (only stun, poison, stun).
 
@@ -71,9 +71,9 @@ Static and/or Dynamic.
 Static.
 
 * Player Name;
-* Hunter Rank;
-* Damage Values;
+* Master Rank/Hunter Rank;
 * DPS;
+* Damage Values;
 * Total.
 
 ***
