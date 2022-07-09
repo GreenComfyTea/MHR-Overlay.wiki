@@ -78,5 +78,5 @@ Things that will be helpful:
   * **Other mods:** *List of other mods you are using*
   * **Config file:** *link to your config file*
   * **Log file:** *link to the log file (MonsterHunterRise/re2_framework_log.txt)*
-  * **Crash dump file:** *link to the crash dump file (MonsterHunterRise/reframework_crash.dmp)*
+  * **Crash dump file:** *link to the crash dump file (MonsterHunterRise/reframework_crash.dmp)* (if you have it)
   * **Screenshots:** *provide as many as possible, maybe even make a video*
