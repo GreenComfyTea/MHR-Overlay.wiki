@@ -76,7 +76,7 @@ Things that will be helpful:
   * **PC Specs:** *Your CPU, amount of RAM, Graphics Card etc.*
   * **Your in-game settings:** *Provide at least your display settings*
   * **Other mods:** *List of other mods you are using*
-  * **Config file:** *link to your config file*
+  * **Config file:** *link to your config file (MonsterHunterRise/reframework/data/MHR Overlay/config.json)* (if you have it)
   * **Log file:** *link to the log file (MonsterHunterRise/re2_framework_log.txt)*
   * **Crash dump file:** *link to the crash dump file (MonsterHunterRise/reframework_crash.dmp)* (if you have it)
   * **Screenshots:** *provide as many as possible, maybe even make a video*
