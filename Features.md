@@ -9,10 +9,10 @@
 * Kunai Damage;
 * Installation Damage (Ballista, Cannon, etc);
 * Otomo Damage (Buddy);
-* Monster Damage;
-* Riding Damage;
+* Wyvern Riding Damage (except for launching the monster into the wall/other monster;
 * Poison Damage;
-* Blast Damage.
+* Blast Damage;
+* Other Damage (everything else that is not categorized above, includes some Monster-To-Monster damage).
 
 ***
 ### Supported Ailments
@@ -42,7 +42,6 @@ Static or Dynamic.
 **Data:**
 * Monster Name;
 * Health;
-* Stamina (not actually used, but the game still assigns the values properly);
 * Ailments.
 * Ailment Buildups (only stun, poison, stun).
 
@@ -72,6 +71,7 @@ Static.
 
 * Player Name;
 * Master Rank/Hunter Rank;
+* Cart Count;
 * DPS;
 * Damage Values;
 * Total.
