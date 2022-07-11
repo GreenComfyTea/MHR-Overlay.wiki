@@ -21,7 +21,7 @@ No. This is the mod folder in old version of [REFramework](https://www.nexusmods
 ***
 ### 4. Can I use an older version of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26)?
 
-No. The minimal version of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26) required for this mod to work is v1.2.1.
+No. The minimal version of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26) required for this mod to work is v1.2.7.
 ***
 ### 5. Can I use an older version of [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134)?
 
