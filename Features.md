@@ -10,10 +10,12 @@
 * Installation Damage (Ballista, Cannon, etc);
 * Otomo Damage (Buddy);
 * Endemic Life Damage (Environmental Traps, etc);
-* Wyvern Riding Damage (except for launching the monster into the wall/other monster;
+* Wyvern Riding Damage (except for launching the monster into the wall/other monster);
 * Poison Damage;
 * Blast Damage;
 * Other Damage (everything else that is not categorized above, includes some Monster-To-Monster damage).
+
+There are still damage types and sources that are not tracked.
 
 ***
 ### Supported Ailments
