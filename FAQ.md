@@ -54,7 +54,9 @@ This mod retrieves a lot of data and draws a lot of graphics on the screen. Perf
 
   * Lower "Max Update Rate" in [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134) menu. This will make it so graphics are being drawn at lower frame rate. Note that this will lead to severe jitter of dynamically drawn elements (dynamically positioned large monster UI, small monster UI and endemic life UI) if the value is lower than your monitor frequency;
 
-  * Lower "Customization Menu -> Global Settings -> Performance -> Update Rate".
+  * Lower "Customization Menu -> Global Settings -> Performance -> Max Monster Updates per Tick". Thou its already set to a very low number of 2 by default.
+
+  * Disable UIs that are not essential to you. For example, Small Monster UI or Endemic Life UI. The mod is only retrieving data if the module is visible. The only exception is Damage Meter because there is no data to retrieve, the mod has to collect it manually.
 ***
 ### 11. Is there a way to send damage statistics in chat?
 
