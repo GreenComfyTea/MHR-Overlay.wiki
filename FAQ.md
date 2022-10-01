@@ -75,14 +75,14 @@ Before reporting any issue - make sure it hasn't been reported already. The more
 
 Things that will be helpful:
 
-  * **Description:** *Describe your problem, your actions and provide as much information as possible.*
-  * **OS, version and build:** *For ex., Windows 10 Professional Version 21H1 Build 19043.1466*
-  * **Game version:** *Version of the game*
-  * **REFramework version:** *Version of REFramework*
-  * **PC Specs:** *Your CPU, amount of RAM, Graphics Card etc.*
-  * **Your in-game settings:** *Provide at least your display settings*
-  * **Other mods:** *List of other mods you are using and their versions*
-  * **Config file:** *link to your config file (MonsterHunterRise/reframework/data/MHR Overlay/config.json)* (if you have it)
-  * **Log file:** *link to the log file (MonsterHunterRise/re2_framework_log.txt)*
-  * **Crash dump file:** *link to the crash dump file (MonsterHunterRise/reframework_crash.dmp)* (if you have it)
-  * **Screenshots:** *provide as many as possible, maybe even make a video*
+  * **Description:** *Describe your problem, your actions and provide as much information as possible;*
+  * **OS, version and build:** *For ex., Windows 10 Professional Version 21H1 Build 19043.1466;*
+  * **Game version:** *Version of the game;*
+  * **REFramework version:** *Version of REFramework;*
+  * **PC Specs:** *Your CPU, amount of RAM, Graphics Card etc.;*
+  * **Your in-game settings:** *Provide at least your display settings;*
+  * **Other mods:** *List of other mods you are using and their versions;*
+  * **Config file:** *link to your config file (MonsterHunterRise/reframework/data/MHR Overlay/config.json)* (if you have it);
+  * **Log file:** *link to the log file (MonsterHunterRise/re2_framework_log.txt);*
+  * **Crash dump file:** *link to the crash dump file (MonsterHunterRise/reframework_crash.dmp)* (if you have it);
+  * **Screenshots:** *provide as many as possible, maybe even make a video.*
