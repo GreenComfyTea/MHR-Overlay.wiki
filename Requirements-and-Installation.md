@@ -1,5 +1,5 @@
 ### Requirements
-1) [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26)﻿ (v1.3.4 or above);
+1) [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26)﻿ (v1.3.5 or above);
 2) (Windows only) [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134) (v0.4.0 or above).
 
 [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26) is mandatory. Without it the mod won't work.  
