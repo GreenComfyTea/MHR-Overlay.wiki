@@ -86,3 +86,8 @@ Things that will be helpful:
   * **Log file:** *Link to the log file (MonsterHunterRise/re2_framework_log.txt);*
   * **Crash dump file:** *Link to the crash dump file (MonsterHunterRise/reframework_crash.dmp)* (if you have it);
   * **Screenshots:** *Provide as many as possible, maybe even make a video.*
+
+***
+### 14. RAM usage is high.
+
+This is a bug with REFramework. REFramework garbage collector is not working, it never frees the memory. You have to change it to Lua garbage collector. REF menu -> ScriptRunner -> Garbage Collector Handler -> Managed by Lua.
