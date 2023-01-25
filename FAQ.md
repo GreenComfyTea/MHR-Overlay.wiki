@@ -73,9 +73,8 @@ The game doesn't store damage values. They are collected manually and locally. T
 
 Before reporting any issue - make sure it hasn't been reported already. The more info you provide the higher are the chances that I will be able to reproduce and fix it.
 
-Things that will be helpful:
-
-  * **Description:** *Describe your problem, your actions and provide as much information as possible;*
+  * **Description:** *Describe your problem, provide as much information as possible;*
+  * **Reproduction steps:*** *Step by step describe how the issue can be reproduced on a regular basis;*
   * **OS, version and build:** *For ex., Windows 10 Professional Version 21H1 Build 19043.1466;*
   * **Game version:** *Version of the game;*
   * **REFramework version:** *Version of REFramework;*
