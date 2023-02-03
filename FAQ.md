@@ -89,8 +89,9 @@ Before reporting any issue - make sure it hasn't been reported already. The more
 ***
 ### 14. RAM usage is high.
 
+Update REFramework to v1.3.7.
+
 ***
 ### 15. How to use the mod on Gamepass version of the game?
 Gamepass version is not officially supported since its outdated and doesn't even include sunbreak. I won't be doing anything to support it until it catches up with Steam version. It may circumstantially work but you will have to figure out how to make it work yourself. 
 
-Update REFramework to v1.3.7.
