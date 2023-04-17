@@ -65,7 +65,7 @@ No. And it will never be implemented, because I think It can bring unnecessary t
 ### 12. Damage Meter shows different numbers for me and my friend.
 
 The game doesn't store damage values. They are collected manually and locally. There is no synchronization between mod users. Different numbers are expected. 
-+ The game has it's limitations. Damage is calculated on host. If you're the local player (unless you desync with the host), yours and other people's damage will seem lower for you because the game doesn't send every hit damage to everyone in the party (c) Haato.
++ The game has it's limitations. Damage is calculated on host. "Basically, your damage will always be accurate since you're the local player (unless you desync with the host), but other peoples damage will seem lower for you because the game doesn't send every hit damage to everyone in the party" (c) Haato.
 + Your PC specs, network quality and load, the mod performance, REFramework performance, the game performance, the game's networking logic etc. are affecting the damage hooking.
 
 ***
