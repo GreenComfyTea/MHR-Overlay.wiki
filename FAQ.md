@@ -21,11 +21,11 @@ No. This is the mod folder in old version of [REFramework](https://www.nexusmods
 ***
 ### 4. Can I use an older version of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26)?
 
-No. The minimal version of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26) required for this mod to work is v1.3.7.
+No. The minimal version of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26) required for this mod to work is v1.503.
 ***
 ### 5. Can I use an older version of [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134)?
 
-The minimal version of [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134) required for this mod to work is v0.4.0 on Windows.  
+The minimal version of [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134) required for this mod to work is v0.4.0.
   
 On Steam Deck/Linux/Proton/Wine it **must not** be installed at all for mod to work.
 ***
@@ -94,4 +94,12 @@ Update REFramework to v1.3.7.
 ***
 ### 15. How to use the mod on Gamepass version of the game?
 Gamepass version is not officially supported since its outdated and doesn't even include sunbreak. I won't be doing anything to support it until it catches up with Steam version. It may circumstantially work but you will have to figure out how to make it work yourself. 
+
+***
+### 16. Does REFramework Direct2D work on platforms other than Windows?  
+Yes.  
+**On Linux:** Latest Experimental Proton seems to have it working normally ([cursey/reframework-d2d#5](https://github.com/cursey/reframework-d2d/issues/5)).  
+**Steam Deck:** I've seen people getting it working but I don't have the exact instructions. You will have to figure it out yourself and/or search the nexus pages for information ([REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26?tab=description), [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134), [MHR Overlay](https://www.nexusmods.com/monsterhunterrise/mods/50)).
+
+
 
