@@ -3,9 +3,11 @@
 The overlay has 2 dependencies: **[REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26)** and (optional but recommended) **[REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134)**.  
 1. Install **[REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26)﻿**;  
 2. Install **[REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134)**; 
-    * **Windows**: Works normally.  
-    * **Linux**: Latest Experimental Proton seems to have it working normally as well (**[cursey/reframework-d2d#5](https://github.com/cursey/reframework-d2d/issues/5)**).  
-    * **Steam Deck**: I've seen people getting it working but I don't have the exact instructions. You will have to figure it out yourself and/or search the nexus pages for information (**[REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26?tab=description)**, **[REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134)**).  
+>**:pushpin: Windows:** Works normally.
+
+>**:pushpin: Linux:** Latest Experimental Proton seems to have it working normally as well (https://github.com/cursey/reframework-d2d/issues/5).
+
+>**:pushpin: Steam Deck:** I've seen people getting it working but I don't have the exact instructions. You will have to figure it out yourself and/or search the nexus pages for information (**[REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26?tab=description)**, **[REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134)**, **[MHR Overlay](https://www.nexusmods.com/monsterhunterrise/mods/50)**).
 3. Download the mod from **[nexusmods](https://www.nexusmods.com/monsterhunterrise/mods/50)**;  
 4. Extract the mod from the archive and place it in MonsterHunterRise folder. Refer to **[No. 2](https://github.com/GreenComfyTea/MHR-Overlay/wiki/FAQ/_edit#2-what-is-the-correct-location-of-the-mod)** to verify how the file hierarchy should look like if everything is done correctly.
 
