@@ -10,25 +10,26 @@ Welcome to MHR-Overlay wiki. Here you will find FAQ that can be used as a ground
 
 ***
 ### Credits
-**GreenComfyTea** - creator of the mod and it's main contributor.  
-**cursecat** - creator of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26), [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134) plugin and [Monster Has HP Bar](https://www.nexusmods.com/monsterhunterrise/mods/43) mod, which provided an example on how to retrieve monster HP data.  
-**praydog2** - creator of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26). Contributed huge improvements to the performance of the mod.  
-**coavins** - creator of [coavins damage meter](https://www.nexusmods.com/monsterhunterrise/mods/68) mod.  
+**[GreenComfyTea](https://github.com/GreenComfyTea)** - creator of the mod and it's main contributor.  
+**[cursey](https://github.com/cursey)** - creator of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26), [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134) plugin and [Monster Has HP Bar](https://www.nexusmods.com/monsterhunterrise/mods/43) mod, which provided an example on how to retrieve monster HP data.  
+**[praydog](https://github.com/praydog)** - creator of [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26). Contributed huge improvements to the performance of the mod.  
+**[coavins](https://github.com/coavins)** - creator of [coavins damage meter](https://www.nexusmods.com/monsterhunterrise/mods/68) mod.  
+**[lingsamuel](https://github.com/lingsamuel)** - creator of [Data Reporter and Buff Notification](https://www.nexusmods.com/monsterhunterrise/mods/1609) mod.  
   
-**neatnet** - Korean translation.  
-**s9000008, mcc1** - Traditional Chinese translation.  
-**etnAtker** - Simplified Chinese translation.  
-**AKILAND0214** - Japanese translation.  
+**[neatnet](https://github.com/neatnet)** - Korean translation.  
+**[s9000008](https://github.com/s9000008)**, **[mcc1](https://github.com/mcc1)** - Traditional Chinese translation.  
+**[etnAtker](https://github.com/etnAtker)**, **[sukiqwq](https://github.com/sukiqwq)** - Simplified Chinese translation.  
+**[AKILAND0214](https://github.com/AKILAND0214)** - Japanese translation.  
 ***
 ### Support
 
 You can support me by donating! I would appreciate it! But anyway, thank you for using this mod!
 
  <a href="https://streamelements.com/greencomfytea/tip">
-  <img alt="Qries" src="https://panels-images.twitch.tv/panel-48897356-image-c6155d48-b689-4240-875c-f3141355cb56">
+  <img src="https://panels.twitch.tv/panel-48897356-image-c6155d48-b689-4240-875c-f3141355cb56">
 </a>
 <a href="https://ko-fi.com/greencomfytea">
-  <img alt="Qries" src="https://panels-images.twitch.tv/panel-48897356-image-c2fcf835-87e4-408e-81e8-790789c7acbc">
+  <img src="https://panels.twitch.tv/panel-48897356-image-c2fcf835-87e4-408e-81e8-790789c7acbc">
 </a>
 
 
