@@ -96,9 +96,9 @@ Before reporting any issue - make sure it hasn't been reported already. The more
   * **PC Specs:** *Your CPU, amount of RAM, Graphics Card etc.;*
   * **Your in-game settings:** *Provide at least your display settings;*
   * **Other mods:** *List of other mods you are using and their versions;*
-  * **Config file:** *Link to your config files (MonsterHunterRise/reframework/data/MHR Overlay/configs/)* (if you have it);
-  * **Log file:** *Link to the log file (MonsterHunterRise/re2_framework_log.txt);*
-  * **Crash dump file:** *Link to the crash dump file (MonsterHunterRise/reframework_crash.dmp)* (if you have it);
+  * **Config files:** *Link to your config files (/MonsterHunterRise/reframework/data/MHR Overlay/configs/)* (if you have it);
+  * **Log file:** *Link to the log file (/MonsterHunterRise/re2_framework_log.txt);*
+  * **Crash dump file:** *Link to the crash dump file (/MonsterHunterRise/reframework_crash.dmp)* (if you have it);
   * **Screenshots:** *Provide as many as possible, maybe even make a video.*
 
 ***
