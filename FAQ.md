@@ -110,7 +110,7 @@ Update REFramework to **v1.3.7** or higher.
 
 ***
 ### 15. How to use the mod on Gamepass version of the game?
-Gamepass version is not officially supported it's version is behind. I won't be doing anything to support it until it catches up with Steam version. It may circumstantially work but you will have to figure out how to make it work yourself. 
+Gamepass version is not officially supported. I won't be doing anything to support it until it catches up with Steam version. It may circumstantially work but you will have to figure out how to make it work yourself. 
 
 ***
 ### 16. Does REFramework Direct2D work on platforms other than Windows?  
