@@ -20,6 +20,7 @@ Welcome to MHR-Overlay wiki. Here you will find FAQ that can be used as a ground
 **[s9000008](https://github.com/s9000008)**, **[mcc1](https://github.com/mcc1)** - Traditional Chinese translation.  
 **[etnAtker](https://github.com/etnAtker)**, **[sukiqwq](https://github.com/sukiqwq)** - Simplified Chinese translation.  
 **[AKILAND0214](https://github.com/AKILAND0214)** - Japanese translation.  
+**[Krude](https://github.com/Krude)** - German translation.  
 ***
 ### Support
 
